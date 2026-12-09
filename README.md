@@ -15,9 +15,6 @@ A feature rich, gui integrated OvO mod menu.
 ## To-do
 - Settings
 
-#
-Ideas? Questions? Bug reports? Contact me via Discord at '.awesomeguy.'
-
  ## 
  Not affliated with [Dedra Games](https://dedragames.com/)
 
