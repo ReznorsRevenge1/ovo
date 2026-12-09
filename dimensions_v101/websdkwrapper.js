@@ -67,7 +67,7 @@ globalThis.WebSdkWrapper = (function () {
       get sdk() {
         return globalThis.PokiSDK;
       },
-      scriptSrc: "//m.igroutka.ru/files/scripts/poki/poki-sdk.js",
+      scriptSrc: "//ovo.reznorsrevenge.com/poki/poki-sdk.js",
       hasAds: true,
       hasBanner: false,
       enableOnlyInProduction: false,
