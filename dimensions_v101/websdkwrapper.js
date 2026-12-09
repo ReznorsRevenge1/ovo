@@ -9,7 +9,6 @@ globalThis.WebSdkWrapper = (function () {
     js.src = src;
   }
 
-  // prevent canvas from being selectable on IOS
   (() => {
     let style = document.createElement("style");
     style.innerHTML = `
